@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Our Farm &amp; Methods | [FARM NAME] — [CITY]</title>
+    <meta
+      name="description"
+      content="Learn how [FARM NAME] grows natural, chemical-free organic vegetables in [DISTRICT, STATE] for customers in [CITY]."
+    />
+    <meta property="og:title" content="Our Farm — [FARM NAME]" />
+    <meta property="og:description" content="Our farmer story, natural cultivation methods, and farm photo gallery." />
+    <meta property="og:type" content="website" />
+    <link rel="stylesheet" href="css/styles.css" />
+    <script src="data/farm-config.js" defer></script>
+    <script src="js/i18n.js" defer></script>
+    <script src="js/app.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content" data-i18n="skipToContent">Skip to content</a>
+
+    <header class="site-header">
+      <div class="container header-wrap">
+        <div class="header-inner">
+          <a class="brand" href="index.html">
+            <span class="brand-mark" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z" />
+                <path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12" />
+              </svg>
+            </span>
+            <span class="brand-text">
+              <span class="brand-name" data-config="farmName">[FARM NAME]</span>
+              <span class="brand-loc" data-config="districtState">[DISTRICT, STATE]</span>
+            </span>
+          </a>
+
+          <div class="header-controls">
+            <button id="lang-toggle" class="lang-toggle" type="button" aria-label="Switch language to Hindi">
+              हिन्दी
+            </button>
+            <button
+              id="menu-toggle"
+              class="menu-toggle"
+              type="button"
+              aria-expanded="false"
+              aria-controls="site-nav"
+              aria-label="Menu"
+            >
+              &#9776;
+            </button>
+          </div>
+        </div>
+
+        <nav id="site-nav" class="site-nav" aria-label="Primary navigation">
+          <a href="index.html" data-i18n="navHome">Home</a>
+          <a href="products.html" data-i18n="navProducts">Products</a>
+          <a href="our-farm.html" aria-current="page" data-i18n="navFarm">Our Farm</a>
+          <a href="bulk-orders.html" data-i18n="navBulk">Bulk Orders</a>
+          <a href="contact.html" data-i18n="navContact">Contact</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main-content">
+      <section class="page-banner">
+        <div class="container">
+          <h1 data-i18n="farmTitle">Our Farm &amp; Farming Methods</h1>
+          <p data-i18n="farmLead">
+            Get to know the people and natural practices behind [FARM NAME] in [DISTRICT, STATE].
+          </p>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container">
+          <div class="card">
+            <h2 data-i18n="storyTitle">Our Story</h2>
+            <div id="farm-story-body">
+              <p>
+                [FARM NAME] in [DISTRICT, STATE] grows seasonal vegetables using natural, chemical-free farming practices.
+              </p>
+            </div>
+          </div>
+
+          <!-- Hidden by default unless user enables certification in data/farm-config.js -->
+          <div id="certification-section" class="notice-box mt-20" hidden>
+            <h3 id="cert-title"></h3>
+            <p id="cert-body"></p>
+            <p id="cert-id" class="text-muted"></p>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section-tint">
+        <div class="container">
+          <div class="section-header">
+            <h2 data-i18n="methodsTitle">How We Grow</h2>
+          </div>
+
+          <div class="grid grid-3">
+            <article class="card">
+              <div class="feature-icon" aria-hidden="true">&#127794;</div>
+              <h3 data-i18n="method1Title">Natural Soil Enrichment</h3>
+              <p class="text-muted" data-i18n="method1Text">
+                We feed the soil using cow-dung compost, vermicompost, and crop residue mulching to keep soil healthy.
+              </p>
+            </article>
+
+            <article class="card">
+              <div class="feature-icon" aria-hidden="true">&#9728;&#65039;</div>
+              <h3 data-i18n="method2Title">Seasonal Crop Diversity</h3>
+              <p class="text-muted" data-i18n="method2Text">
+                We grow vegetables suited to each local season in [DISTRICT, STATE], reducing pest stress naturally.
+              </p>
+            </article>
+
+            <article class="card">
+              <div class="feature-icon" aria-hidden="true">&#128167;</div>
+              <h3 data-i18n="method3Title">Clean Water &amp; Hand Care</h3>
+              <p class="text-muted" data-i18n="method3Text">
+                Fields are monitored daily by hand and weeds are managed mechanically or through mulching.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container">
+          <div class="section-header">
+            <h2 data-i18n="galleryTitle">Glimpses From the Field</h2>
+          </div>
+
+          <div class="grid grid-3">
+            <figure class="gallery-card" style="margin:0;">
+              <img
+                src="images/hero-farm.jpg"
+                alt="Freshly harvested organic vegetables in bamboo basket"
+                width="600"
+                height="450"
+                loading="lazy"
+              />
+              <figcaption class="gallery-caption" data-i18n="galleryCap1">
+                Freshly harvested organic vegetables ready for local delivery.
+              </figcaption>
+            </figure>
+
+            <figure class="gallery-card" style="margin:0;">
+              <img
+                src="images/farm-field.jpg"
+                alt="Raised organic vegetable beds with dry straw mulching"
+                width="600"
+                height="450"
+                loading="lazy"
+              />
+              <figcaption class="gallery-caption" data-i18n="galleryCap2">
+                Raised vegetable beds with natural mulching in the field.
+              </figcaption>
+            </figure>
+
+            <figure class="gallery-card" style="margin:0;">
+              <img
+                src="images/farm-compost.jpg"
+                alt="Hands holding dark organic compost soil over green farm bed"
+                width="600"
+                height="450"
+                loading="lazy"
+              />
+              <figcaption class="gallery-caption" data-i18n="galleryCap3">
+                Rich organic compost used to nourish our farm soil.
+              </figcaption>
+            </figure>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <div class="footer-grid">
+          <div>
+            <h3 data-config="farmName">[FARM NAME]</h3>
+            <p data-i18n="footerTagline">Direct farm-to-home organic produce from [DISTRICT, STATE].</p>
+          </div>
+          <div>
+            <h3 data-i18n="footerQuickLinks">Pages</h3>
+            <ul class="footer-links">
+              <li><a href="index.html" data-i18n="navHome">Home</a></li>
+              <li><a href="products.html" data-i18n="navProducts">Products</a></li>
+              <li><a href="our-farm.html" data-i18n="navFarm">Our Farm</a></li>
+              <li><a href="bulk-orders.html" data-i18n="navBulk">Bulk Orders</a></li>
+              <li><a href="contact.html" data-i18n="navContact">Contact</a></li>
+            </ul>
+          </div>
+          <div>
+            <h3 data-i18n="footerContact">Direct Contact</h3>
+            <ul class="footer-links">
+              <li>
+                <a href="#" data-tel-link>
+                  <span data-i18n="contactPhoneLabel">Phone Number:</span>
+                  <span data-config="phoneDisplay">[NUMBER]</span>
+                </a>
+              </li>
+              <li>
+                <a href="#" data-wa-general target="_blank" rel="noopener noreferrer" data-i18n="chatWhatsappBtn">
+                  Chat on WhatsApp
+                </a>
+              </li>
+            </ul>
+          </div>
+        </div>
+        <div class="footer-bottom" data-i18n="footerBottom">
+          [FARM NAME] • [DISTRICT, STATE] • No online payment — order directly on WhatsApp.
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

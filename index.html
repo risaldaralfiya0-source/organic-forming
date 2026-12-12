@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>[FARM NAME] | Fresh Organic Vegetables in [CITY]</title>
+    <meta
+      name="description"
+      content="Buy fresh organic vegetables in [CITY] directly from [FARM NAME] in [DISTRICT, STATE]. Seasonal chemical-free produce ordered directly on WhatsApp."
+    />
+    <meta
+      name="keywords"
+      content="organic vegetables in [CITY], farm fresh vegetables [CITY], [FARM NAME], [DISTRICT, STATE] organic farm"
+    />
+    <meta property="og:title" content="[FARM NAME] — Organic Vegetables in [CITY]" />
+    <meta
+      property="og:description"
+      content="Seasonal, chemical-free vegetables grown in [DISTRICT, STATE]. Order directly from the farmer on WhatsApp."
+    />
+    <meta property="og:type" content="website" />
+    <link rel="stylesheet" href="css/styles.css" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "LocalBusiness",
+        "name": "[FARM NAME]",
+        "description": "Fresh organic vegetables in [CITY] grown naturally in [DISTRICT, STATE]. Direct farm orders via WhatsApp.",
+        "areaServed": "[CITY]",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "[CITY]",
+          "addressRegion": "[DISTRICT, STATE]",
+          "addressCountry": "IN"
+        },
+        "telephone": "[NUMBER]"
+      }
+    </script>
+    <script src="data/farm-config.js" defer></script>
+    <script src="data/products.js" defer></script>
+    <script src="js/i18n.js" defer></script>
+    <script src="js/app.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content" data-i18n="skipToContent">Skip to content</a>
+
+    <header class="site-header">
+      <div class="container header-wrap">
+        <div class="header-inner">
+          <a class="brand" href="index.html">
+            <span class="brand-mark" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z" />
+                <path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12" />
+              </svg>
+            </span>
+            <span class="brand-text">
+              <span class="brand-name" data-config="farmName">[FARM NAME]</span>
+              <span class="brand-loc" data-config="districtState">[DISTRICT, STATE]</span>
+            </span>
+          </a>
+
+          <div class="header-controls">
+            <button id="lang-toggle" class="lang-toggle" type="button" aria-label="Switch language to Hindi">
+              हिन्दी
+            </button>
+            <button
+              id="menu-toggle"
+              class="menu-toggle"
+              type="button"
+              aria-expanded="false"
+              aria-controls="site-nav"
+              aria-label="Menu"
+            >
+              &#9776;
+            </button>
+          </div>
+        </div>
+
+        <nav id="site-nav" class="site-nav" aria-label="Primary navigation">
+          <a href="index.html" aria-current="page" data-i18n="navHome">Home</a>
+          <a href="products.html" data-i18n="navProducts">Products</a>
+          <a href="our-farm.html" data-i18n="navFarm">Our Farm</a>
+          <a href="bulk-orders.html" data-i18n="navBulk">Bulk Orders</a>
+          <a href="contact.html" data-i18n="navContact">Contact</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main-content">
+      <section class="hero">
+        <div class="container hero-grid">
+          <div>
+            <span class="eyebrow" data-i18n="homeEyebrow">Direct From Farm • [DISTRICT, STATE]</span>
+            <h1 data-i18n="homeHeroTitle">Fresh Organic Vegetables From [FARM NAME]</h1>
+            <p class="lead" data-i18n="homeHeroLead">
+              Seasonal, chemical-free produce grown with care in [DISTRICT, STATE]. Order directly from the farmer on WhatsApp — no middlemen, no online payment needed.
+            </p>
+            <div class="hero-actions">
+              <a class="btn btn-primary" href="products.html" data-i18n="homeCtaBrowse">See Today's Produce</a>
+              <a class="btn btn-whatsapp" href="#" data-wa-general target="_blank" rel="noopener noreferrer" data-i18n="homeCtaWhatsapp">
+                Order on WhatsApp
+              </a>
+            </div>
+            <p class="hero-note" data-i18n="homeHeroNote">Serving households, shops &amp; kitchens in [CITY].</p>
+          </div>
+
+          <div class="hero-media">
+            <img
+              src="images/hero-farm.jpg"
+              alt="Freshly harvested Indian organic vegetables in a woven basket"
+              width="800"
+              height="500"
+            />
+          </div>
+        </div>
+      </section>
+
+      <section class="section section-tint">
+        <div class="container">
+          <div class="section-header">
+            <span class="eyebrow" data-i18n="homeFeaturedEyebrow">Fresh Harvest</span>
+            <h2 data-i18n="homeFeaturedTitle">Featured Produce</h2>
+            <p class="text-muted" data-i18n="homeFeaturedSub">
+              Edit prices and availability anytime in one simple file (data/products.js).
+            </p>
+          </div>
+
+          <div id="featured-products-grid" class="grid grid-2"></div>
+
+          <div class="mt-20">
+            <a class="btn btn-outline" href="products.html" data-i18n="homeViewAll">View All Produce</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container">
+          <div class="section-header">
+            <span class="eyebrow" data-i18n="whyEyebrow">Honest Farming</span>
+            <h2 data-i18n="whyTitle">Why Choose [FARM NAME]</h2>
+          </div>
+
+          <div class="grid grid-3">
+            <article class="card">
+              <div class="feature-icon" aria-hidden="true">&#127793;</div>
+              <h3 data-i18n="why1Title">Grown Without Synthetic Chemicals</h3>
+              <p class="text-muted" data-i18n="why1Text">
+                We focus on natural soil care, farm compost, and seasonal crop rotation rather than chemical sprays.
+              </p>
+            </article>
+
+            <article class="card">
+              <div class="feature-icon" aria-hidden="true">&#129388;</div>
+              <h3 data-i18n="why2Title">Harvested Fresh to Order</h3>
+              <p class="text-muted" data-i18n="why2Text">
+                Vegetables are picked after your WhatsApp confirmation so you receive fresh produce, not cold-storage stock.
+              </p>
+            </article>
+
+            <article class="card">
+              <div class="feature-icon" aria-hidden="true">&#129309;</div>
+              <h3 data-i18n="why3Title">Direct Farmer Pricing</h3>
+              <p class="text-muted" data-i18n="why3Text">
+                You buy straight from the grower in [DISTRICT, STATE] with clear per-kg rates and simple WhatsApp ordering.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section-earth">
+        <div class="container">
+          <div class="card">
+            <h2 data-i18n="homeBulkBannerTitle">Ordering for a Shop, Restaurant, or Housing Society?</h2>
+            <p class="lead" data-i18n="homeBulkBannerText">
+              Send your regular or one-time bulk vegetable requirement directly to our farm.
+            </p>
+            <a class="btn btn-earth" href="bulk-orders.html" data-i18n="homeBulkBannerBtn">Send Bulk Enquiry</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <div class="footer-grid">
+          <div>
+            <h3 data-config="farmName">[FARM NAME]</h3>
+            <p data-i18n="footerTagline">Direct farm-to-home organic produce from [DISTRICT, STATE].</p>
+          </div>
+          <div>
+            <h3 data-i18n="footerQuickLinks">Pages</h3>
+            <ul class="footer-links">
+              <li><a href="index.html" data-i18n="navHome">Home</a></li>
+              <li><a href="products.html" data-i18n="navProducts">Products</a></li>
+              <li><a href="our-farm.html" data-i18n="navFarm">Our Farm</a></li>
+              <li><a href="bulk-orders.html" data-i18n="navBulk">Bulk Orders</a></li>
+              <li><a href="contact.html" data-i18n="navContact">Contact</a></li>
+            </ul>
+          </div>
+          <div>
+            <h3 data-i18n="footerContact">Direct Contact</h3>
+            <ul class="footer-links">
+              <li>
+                <a href="#" data-tel-link>
+                  <span data-i18n="contactPhoneLabel">Phone Number:</span>
+                  <span data-config="phoneDisplay">[NUMBER]</span>
+                </a>
+              </li>
+              <li>
+                <a href="#" data-wa-general target="_blank" rel="noopener noreferrer" data-i18n="chatWhatsappBtn">
+                  Chat on WhatsApp
+                </a>
+              </li>
+            </ul>
+          </div>
+        </div>
+        <div class="footer-bottom" data-i18n="footerBottom">
+          [FARM NAME] • [DISTRICT, STATE] • No online payment — order directly on WhatsApp.
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Bulk Orders — Organic Vegetables in [CITY] | [FARM NAME]</title>
+    <meta
+      name="description"
+      content="Bulk organic vegetable orders in [CITY] for shops, restaurants, and housing societies directly from [FARM NAME] in [DISTRICT, STATE]."
+    />
+    <meta property="og:title" content="Bulk Orders — [FARM NAME]" />
+    <meta property="og:description" content="Direct wholesale and bulk organic vegetable enquiry for shops, restaurants, and societies." />
+    <meta property="og:type" content="website" />
+    <link rel="stylesheet" href="css/styles.css" />
+    <script src="data/farm-config.js" defer></script>
+    <script src="js/i18n.js" defer></script>
+    <script src="js/app.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content" data-i18n="skipToContent">Skip to content</a>
+
+    <header class="site-header">
+      <div class="container header-wrap">
+        <div class="header-inner">
+          <a class="brand" href="index.html">
+            <span class="brand-mark" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z" />
+                <path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12" />
+              </svg>
+            </span>
+            <span class="brand-text">
+              <span class="brand-name" data-config="farmName">[FARM NAME]</span>
+              <span class="brand-loc" data-config="districtState">[DISTRICT, STATE]</span>
+            </span>
+          </a>
+
+          <div class="header-controls">
+            <button id="lang-toggle" class="lang-toggle" type="button" aria-label="Switch language to Hindi">
+              हिन्दी
+            </button>
+            <button
+              id="menu-toggle"
+              class="menu-toggle"
+              type="button"
+              aria-expanded="false"
+              aria-controls="site-nav"
+              aria-label="Menu"
+            >
+              &#9776;
+            </button>
+          </div>
+        </div>
+
+        <nav id="site-nav" class="site-nav" aria-label="Primary navigation">
+          <a href="index.html" data-i18n="navHome">Home</a>
+          <a href="products.html" data-i18n="navProducts">Products</a>
+          <a href="our-farm.html" data-i18n="navFarm">Our Farm</a>
+          <a href="bulk-orders.html" aria-current="page" data-i18n="navBulk">Bulk Orders</a>
+          <a href="contact.html" data-i18n="navContact">Contact</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main-content">
+      <section class="page-banner">
+        <div class="container">
+          <h1 data-i18n="bulkTitle">Bulk Orders &amp; Wholesale Enquiry</h1>
+          <p data-i18n="bulkLead">
+            For kirana stores, organic shops, restaurants, hostels, and residential societies in and around [CITY].
+          </p>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container">
+          <div class="form-card">
+            <h2 data-i18n="bulkFormTitle">Send Your Requirement</h2>
+
+            <form id="bulk-order-form" class="form-grid mt-12">
+              <div class="form-grid form-grid-2">
+                <div class="field">
+                  <label for="bulk-buyer-type" data-i18n="bulkBuyerType">Buyer Type</label>
+                  <select id="bulk-buyer-type" name="buyerType" required>
+                    <option value="shop" data-i18n="buyerShop">Vegetable / Kirana / Organic Shop</option>
+                    <option value="restaurant" data-i18n="buyerRestaurant">Restaurant / Cafe / Mess</option>
+                    <option value="society" data-i18n="buyerSociety">Housing Society / Group Order</option>
+                    <option value="other" data-i18n="buyerOther">Other Bulk Buyer</option>
+                  </select>
+                </div>
+
+                <div class="field">
+                  <label for="bulk-org-name" data-i18n="bulkOrgName">Shop, Restaurant, or Society Name</label>
+                  <input
+                    id="bulk-org-name"
+                    name="orgName"
+                    type="text"
+                    required
+                    data-i18n-placeholder="bulkOrgPlaceholder"
+                    placeholder="e.g., Green Basket Store / Shanti Apartments"
+                  />
+                </div>
+              </div>
+
+              <div class="form-grid form-grid-2">
+                <div class="field">
+                  <label for="bulk-contact-name" data-i18n="bulkContactName">Your Name</label>
+                  <input
+                    id="bulk-contact-name"
+                    name="contactName"
+                    type="text"
+                    required
+                    data-i18n-placeholder="bulkContactPlaceholder"
+                    placeholder="Enter your name"
+                  />
+                </div>
+
+                <div class="field">
+                  <label for="bulk-phone" data-i18n="bulkPhone">Phone / WhatsApp Number</label>
+                  <input
+                    id="bulk-phone"
+                    name="phone"
+                    type="tel"
+                    inputmode="numeric"
+                    required
+                    data-i18n-placeholder="bulkPhonePlaceholder"
+                    placeholder="10-digit mobile number"
+                  />
+                </div>
+              </div>
+
+              <div class="field">
+                <label for="bulk-items" data-i18n="bulkItems">Vegetables Needed &amp; Approximate Quantity (kg)</label>
+                <textarea
+                  id="bulk-items"
+                  name="items"
+                  rows="3"
+                  required
+                  data-i18n-placeholder="bulkItemsPlaceholder"
+                  placeholder="e.g., Tomatoes 20 kg, Palak 10 kg, Potatoes 30 kg"
+                ></textarea>
+              </div>
+
+              <div class="form-grid form-grid-2">
+                <div class="field">
+                  <label for="bulk-frequency" data-i18n="bulkFrequency">Delivery Frequency</label>
+                  <select id="bulk-frequency" name="frequency">
+                    <option value="once" data-i18n="freqOnce">One-time / Trial Order</option>
+                    <option value="twice_week" data-i18n="freqTwiceWeek">Twice a Week</option>
+                    <option value="weekly" data-i18n="freqWeekly">Weekly</option>
+                    <option value="daily" data-i18n="freqDaily">Daily Supply</option>
+                  </select>
+                </div>
+
+                <div class="field">
+                  <label for="bulk-area" data-i18n="bulkArea">Delivery Area / Locality</label>
+                  <input
+                    id="bulk-area"
+                    name="area"
+                    type="text"
+                    required
+                    data-i18n-placeholder="bulkAreaPlaceholder"
+                    placeholder="Area in [CITY]"
+                  />
+                </div>
+              </div>
+
+              <div class="field">
+                <label for="bulk-notes" data-i18n="bulkNotes">Additional Notes (Optional)</label>
+                <textarea
+                  id="bulk-notes"
+                  name="notes"
+                  rows="2"
+                  data-i18n-placeholder="bulkNotesPlaceholder"
+                  placeholder="Preferred morning delivery time, packaging notes, etc."
+                ></textarea>
+              </div>
+
+              <div>
+                <button class="btn btn-whatsapp btn-block" type="submit" data-i18n="bulkSubmitBtn">
+                  Prepare &amp; Send on WhatsApp
+                </button>
+              </div>
+            </form>
+
+            <div id="bulk-result" class="form-result" hidden>
+              <h3 data-i18n="bulkResultTitle">Your Bulk Enquiry Is Ready</h3>
+              <p class="text-muted" data-i18n="bulkResultHint">
+                Tap below to send this message directly on WhatsApp, or copy it if needed.
+              </p>
+              <pre id="bulk-message-preview"></pre>
+              <div class="result-actions">
+                <a id="bulk-open-whatsapp" class="btn btn-whatsapp" href="#" target="_blank" rel="noopener noreferrer" data-i18n="bulkOpenWhatsapp">
+                  Open in WhatsApp
+                </a>
+                <button id="bulk-copy-btn" class="btn btn-outline" type="button" data-i18n="bulkCopyBtn">
+                  Copy Message
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <div class="footer-grid">
+          <div>
+            <h3 data-config="farmName">[FARM NAME]</h3>
+            <p data-i18n="footerTagline">Direct farm-to-home organic produce from [DISTRICT, STATE].</p>
+          </div>
+          <div>
+            <h3 data-i18n="footerQuickLinks">Pages</h3>
+            <ul class="footer-links">
+              <li><a href="index.html" data-i18n="navHome">Home</a></li>
+              <li><a href="products.html" data-i18n="navProducts">Products</a></li>
+              <li><a href="our-farm.html" data-i18n="navFarm">Our Farm</a></li>
+              <li><a href="bulk-orders.html" data-i18n="navBulk">Bulk Orders</a></li>
+              <li><a href="contact.html" data-i18n="navContact">Contact</a></li>
+            </ul>
+          </div>
+          <div>
+            <h3 data-i18n="footerContact">Direct Contact</h3>
+            <ul class="footer-links">
+              <li>
+                <a href="#" data-tel-link>
+                  <span data-i18n="contactPhoneLabel">Phone Number:</span>
+                  <span data-config="phoneDisplay">[NUMBER]</span>
+                </a>
+              </li>
+              <li>
+                <a href="#" data-wa-general target="_blank" rel="noopener noreferrer" data-i18n="chatWhatsappBtn">
+                  Chat on WhatsApp
+                </a>
+              </li>
+            </ul>
+          </div>
+        </div>
+        <div class="footer-bottom" data-i18n="footerBottom">
+          [FARM NAME] • [DISTRICT, STATE] • No online payment — order directly on WhatsApp.
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
